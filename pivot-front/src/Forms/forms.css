@@ -1,0 +1,114 @@
+.auth-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: #f3f4f6; /* El fondo claro neutro es perfecto para que la tarjeta resalte */
+    font-family: Arial, Helvetica, sans-serif;
+    position: relative;
+}
+
+.auth-card {
+    background-color: white;
+    padding: 40px;
+    border-radius: 12px;
+    /* Sombra elegantemente tintada con tu paleta */
+    box-shadow: 0 4px 15px rgba(151, 197, 180, 0.25);
+    width: 100%;
+    max-width: 400px; 
+}
+
+.auth-title {
+    text-align: center;
+    margin-bottom: 24px;
+    color: #97C5B4; /* Título en tu verde principal */
+}
+
+.auth-form {
+    display: flex;
+    flex-direction: column;
+    gap: 16px; 
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    text-align: left; 
+}
+
+.form-group label {
+    margin-bottom: 6px;
+    font-weight: 500;
+    color: #555;
+    font-size: 14px;
+}
+
+.form-input {
+    padding: 10px 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 16px;
+}
+
+.form-input:focus {
+    border-color: #97C5B4; /* El borde al escribir ahora es verde principal */
+    outline: none;
+}
+
+.form-checkbox-group {
+    display: flex;
+    align-items: flex-start;
+    gap: 8px;
+    font-size: 13px;
+    color: #666;
+    margin-bottom: 8px;
+}
+
+.form-checkbox-group input {
+    margin-top: 3px; 
+}
+
+.form-checkbox-group a {
+    color: #97C5B4; /* Enlace en verde principal */
+    text-decoration: none;
+    font-weight: 600;
+    transition: color 0.3s ease;
+}
+
+.form-checkbox-group a:hover {
+    color: #A3D4C4; /* Verde intermedio al pasar el mouse */
+}
+
+.auth-button {
+    padding: 12px;
+    background-color: #97C5B4; /* Botón en verde oscuro */
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.auth-button:hover {
+    background-color: #A3D4C4; /* Verde intermedio al pasar el mouse */
+}
+
+.back-button {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    text-decoration: none;
+    color: #555;
+    font-weight: bold;
+    font-size: 16px;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    transition: color 0.3s;
+}
+
+.back-button:hover {
+    color: #97C5B4; /* Al pasar el mouse, resalta con tu color principal */
+}

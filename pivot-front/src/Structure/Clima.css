@@ -1,0 +1,66 @@
+.widget-clima {
+    display: flex;
+    align-items: center;
+    background-color: #ffffff; 
+    border: 1px solid #D1EAE0; 
+    border-radius: 30px;
+    padding: 2px 15px 2px 5px;
+    box-shadow: 0 2px 8px rgba(151, 197, 180, 0.15);
+    transition: all 0.3s ease;
+    gap: 5px;
+}
+
+.clima-icon {
+    width: 35px;
+    height: 35px;
+    object-fit: contain;
+    filter: drop-shadow(0px 2px 2px rgba(0,0,0,0.1));
+}
+
+.clima-info {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    line-height: 1.1;
+    text-align: left;
+}
+
+.clima-temp {
+    font-size: 14px;
+    font-weight: bold;
+    color: #2d6a4f;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.clima-desc {
+    font-size: 10px;
+    color: #888;
+    text-transform: capitalize;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.clima-loading {
+    font-size: 12px;
+    color: #888;
+    padding: 8px 12px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+[data-theme='dark'] .widget-clima {
+    background-color: #202523;
+    border-color: #354b40;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.28);
+}
+
+[data-theme='dark'] .clima-temp {
+    color: #a9d2bf;
+}
+
+[data-theme='dark'] .clima-desc,
+[data-theme='dark'] .clima-loading {
+    color: #b7c3bd;
+}
+
+[data-theme='dark'] .clima-icon {
+    filter: drop-shadow(0 2px 3px rgba(0, 0, 0, 0.35));
+}

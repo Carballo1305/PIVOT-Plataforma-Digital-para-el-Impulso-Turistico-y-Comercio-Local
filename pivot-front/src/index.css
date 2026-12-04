@@ -1,0 +1,154 @@
+[data-theme='dark'] {
+    color-scheme: dark;
+    background: #1c1e1d;
+    color: #e8efeb;
+}
+
+[data-theme='dark'] body {
+    background: #1c1e1d;
+    color: #e8efeb;
+}
+
+[data-theme='dark'] main {
+    background: #1c1e1d !important;
+}
+
+[data-theme='dark'] .branches-section,
+[data-theme='dark'] .map-section-wrapper {
+    background: #1c1e1d;
+}
+
+[data-theme='dark'] .branches-section h1,
+[data-theme='dark'] .branches-section h2 {
+    color: #d3e6dc;
+}
+
+[data-theme='dark'] .branch-card,
+[data-theme='dark'] .fav-card,
+[data-theme='dark'] .favorites-message-box,
+[data-theme='dark'] .profile-card,
+[data-theme='dark'] .settings-card,
+[data-theme='dark'] .business-form-card,
+[data-theme='dark'] .plan-card,
+[data-theme='dark'] .empty-state-box,
+[data-theme='dark'] .provider-card,
+[data-theme='dark'] .pending-card,
+[data-theme='dark'] .auth-card {
+    background-color: #242927;
+    color: #e8efeb;
+    border-color: #35423c;
+}
+
+[data-theme='dark'] .pending-actions,
+[data-theme='dark'] .pending-provider,
+[data-theme='dark'] .user-data-display {
+    background-color: #202523;
+    color: #d2dbd6;
+    border-color: #35423c;
+}
+
+[data-theme='dark'] .auth-container {
+    background-color: #1c1e1d;
+}
+
+[data-theme='dark'] .back-button,
+[data-theme='dark'] .data-value,
+[data-theme='dark'] .profile-form h3,
+[data-theme='dark'] .plan-name,
+[data-theme='dark'] .plan-price,
+[data-theme='dark'] .plan-features li,
+[data-theme='dark'] .suscription-subtitle,
+[data-theme='dark'] .btn-regresar-suscripcion,
+[data-theme='dark'] .btn-back-nav {
+    color: #d2dbd6;
+}
+
+[data-theme='dark'] .admin-container {
+    color: #e8efeb;
+}
+
+[data-theme='dark'] .admin-header {
+    border-bottom-color: #8d6a2c;
+}
+
+[data-theme='dark'] .admin-title {
+    color: #f0c66f;
+}
+
+[data-theme='dark'] .pending-info {
+    color: #d2dbd6;
+}
+
+[data-theme='dark'] .pending-category {
+    background-color: #303733;
+    color: #d2dbd6;
+}
+
+[data-theme='dark'] .pending-actions {
+    border-top-color: #35423c;
+}
+
+[data-theme='dark'] .plan-card.premium {
+    background: linear-gradient(145deg, #242927, #383521);
+    border-color: #a17b2d;
+}
+
+[data-theme='dark'] .plan-price span {
+    color: #aab8b1;
+}
+
+[data-theme='dark'] .branch-category-badge {
+    background: rgba(31, 44, 38, 0.94);
+    border-color: #537365;
+    color: #c4e0d2;
+}
+
+[data-theme='dark'] .branch-info,
+[data-theme='dark'] .fav-info,
+[data-theme='dark'] .provider-active-text,
+[data-theme='dark'] .provider-info,
+[data-theme='dark'] .profile-content,
+[data-theme='dark'] .form-checkbox-group,
+[data-theme='dark'] .form-group label,
+[data-theme='dark'] .data-label,
+[data-theme='dark'] .settings-label,
+[data-theme='dark'] .settings-card h3,
+[data-theme='dark'] .favorites-message-box h3,
+[data-theme='dark'] .favorites-message-box p {
+    color: #d2dbd6;
+}
+
+[data-theme='dark'] input:not([type='checkbox']):not([type='radio']),
+[data-theme='dark'] select,
+[data-theme='dark'] textarea,
+[data-theme='dark'] .form-input,
+[data-theme='dark'] .form-select,
+[data-theme='dark'] .form-textarea {
+    background-color: #202523;
+    color: #e8efeb;
+    border-color: #52635a;
+}
+
+[data-theme='dark'] input::placeholder,
+[data-theme='dark'] textarea::placeholder {
+    color: #aab8b1;
+}
+
+[data-theme='dark'] .map-section-wrapper #map-container {
+    border-color: #35423c;
+}
+
+[data-theme='dark'] .footer,
+[data-theme='dark'] footer {
+    background-color: #151817;
+}
+
+[data-theme='dark'] .favorites-container,
+[data-theme='dark'] .profile-container,
+[data-theme='dark'] .add-business-container,
+[data-theme='dark'] .mis-negocios-container,
+[data-theme='dark'] .suscription-wrapper,
+[data-theme='dark'] .settings-container,
+[data-theme='dark'] .admin-container {
+    color: #e8efeb;
+}

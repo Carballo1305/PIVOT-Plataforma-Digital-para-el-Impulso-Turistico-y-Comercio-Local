@@ -1,0 +1,41 @@
+.map-section-wrapper {
+    padding: 60px 20px; 
+    background-color: whitesmoke;
+    display: flex;
+    justify-content: center;
+}
+
+#map-container {
+    width: 100%;
+    max-width: 1200px; 
+    height: 450px;
+    border-radius: 16px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+    border: 2px solid #FFF0F5;
+}
+
+.sidebar {
+    background-color: rgb(35 55 75 / 90%);
+    color: #fff;
+    padding: 6px 12px;
+    font-family: Arial, Helvetica, sans-serif;
+    z-index: 1;
+    position: absolute;
+    top: 0;
+    left: 0;
+    margin: 12px;
+    border-radius: 4px;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    width: 100%;
+    min-height: 100vh;
+    overflow-x: hidden;
+}

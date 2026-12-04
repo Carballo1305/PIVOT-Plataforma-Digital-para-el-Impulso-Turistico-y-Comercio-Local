@@ -1,0 +1,211 @@
+.detalle-container {
+    padding: 24px 20px 60px;
+    max-width: 900px;
+    margin: 0 auto;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.detalle-error {
+    text-align: center;
+    padding: 100px 20px;
+}
+
+.btn-regresar {
+    display: inline-flex;
+    align-items: center;
+    text-decoration: none;
+    color: #97C5B4;
+    font-weight: 600;
+    font-size: 16px;
+    margin-bottom: 24px;
+    transition: transform 0.2s ease, color 0.2s ease;
+}
+
+.btn-regresar:hover {
+    color: #A3D4C4;
+    transform: translateX(-5px);
+}
+
+.detalle-titulo {
+    font-size: 36px;
+    color: #97C5B4; 
+    margin-bottom: 24px;
+    font-weight: 800;
+}
+
+.detalle-imagen-wrapper {
+    width: 100%;
+    height: 400px;
+    overflow: hidden;
+    border-radius: 16px;
+    box-shadow: 0 10px 30px rgba(151, 197, 180, 0.2); 
+    margin-bottom: 30px;
+}
+
+.detalle-imagen {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+}
+
+.detalle-imagen:hover {
+    transform: scale(1.02);
+}
+
+.detalle-info-box {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    background-color: #ffffff;
+    padding: 32px;
+    border-radius: 16px;
+    box-shadow: 0 4px 20px rgba(151, 197, 180, 0.15); 
+    border: 1px solid #D1EAE0;
+}
+
+@media (min-width: 768px) {
+    .detalle-info-box {
+        flex-direction: row;
+        justify-content: space-between;
+    }
+    
+    .detalle-descripcion-seccion {
+        flex: 2;
+        padding-right: 40px;
+        border-right: 1px solid #D1EAE0; 
+    }
+
+    .detalle-precio-seccion {
+        flex: 1;
+        padding-left: 20px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+    }
+}
+
+.detalle-descripcion-seccion h3 {
+    font-size: 22px;
+    color: #97C5B4; /* Subtítulo en verde principal */
+    margin-top: 0;
+    margin-bottom: 12px;
+}
+
+.detalle-descripcion-seccion p {
+    color: #555;
+    line-height: 1.6;
+    font-size: 16px;
+    margin: 0;
+}
+
+.detalle-precio-seccion h4 {
+    margin: 0 0 10px 0;
+    color: #A3D4C4; 
+    font-size: 14px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.precio-destacado {
+    color: #97C5B4;
+    font-size: 28px;
+    font-weight: bold;
+    margin: 0;
+}
+
+.detail-page {
+    min-height: 100vh;
+    padding-top: 190px;
+    background: #fff;
+    transition: background-color 0.25s ease, color 0.25s ease;
+}
+
+.detalle-map-title {
+    margin-bottom: 15px;
+    color: #333;
+}
+
+.detalle-map-wrapper {
+    height: 350px;
+    width: 100%;
+    overflow: hidden;
+    border: 2px solid #eee;
+    border-radius: 12px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+}
+
+.detalle-map-placeholder {
+    margin-top: 30px;
+    padding: 20px;
+    border-radius: 8px;
+    background: #f8f9fa;
+    color: #666;
+    text-align: center;
+}
+
+.detalle-recommendations {
+    margin-top: 15px;
+    padding: 10px;
+    border-radius: 8px;
+    background: #fff3cd;
+    color: #856404;
+}
+
+@media (max-width: 760px) {
+    .detail-page {
+        padding-top: 125px;
+    }
+
+    .detalle-container {
+        padding: 20px 16px 40px;
+    }
+
+    .detalle-titulo {
+        font-size: 28px;
+    }
+
+    .detalle-imagen-wrapper {
+        height: 280px;
+    }
+
+    .detalle-info-box {
+        padding: 24px;
+    }
+}
+
+[data-theme='dark'] .detail-page {
+    background: #1c1e1d;
+    color: #e8efeb;
+}
+
+[data-theme='dark'] .detalle-info-box {
+    background-color: #171a19;
+    border-color: #285247;
+    box-shadow: 0 8px 26px rgba(0, 0, 0, 0.2);
+}
+
+[data-theme='dark'] .detalle-descripcion-seccion p {
+    color: #c1cbc6;
+}
+
+[data-theme='dark'] .detalle-descripcion-seccion strong,
+[data-theme='dark'] .detalle-map-title {
+    color: #e8efeb !important;
+}
+
+[data-theme='dark'] .detalle-map-wrapper {
+    border-color: #285247;
+}
+
+[data-theme='dark'] .detalle-map-placeholder {
+    background: #242927 !important;
+    color: #c1cbc6 !important;
+}
+
+[data-theme='dark'] .detalle-recommendations {
+    background: #383521 !important;
+    color: #f3dfa0 !important;
+}

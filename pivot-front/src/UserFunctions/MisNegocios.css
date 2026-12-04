@@ -1,0 +1,206 @@
+.mis-negocios-container {
+    max-width: 1000px;
+    margin: 120px auto 40px;
+    padding: 0 20px;
+    font-family: Arial, sans-serif;
+}
+
+.mis-negocios-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+    border-bottom: 2px solid #D1EAE0;
+    padding-bottom: 15px;
+}
+
+.mis-negocios-title {
+    font-size: 32px;
+    color: #2d6a4f;
+    margin: 0;
+}
+
+.btn-add-new {
+    background-color: #2d6a4f;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+
+.btn-add-new:hover {
+    background-color: #1b4332;
+}
+
+.provider-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+}
+
+@media (min-width: 768px) {
+    .provider-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+.provider-card {
+    background-color: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    border: 1px solid #eee;
+}
+
+.provider-img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+
+.provider-info {
+    padding: 20px;
+    flex-grow: 1;
+}
+
+/* ETIQUETAS DE ESTADO */
+.status-badge {
+    display: inline-block;
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: bold;
+    text-transform: uppercase;
+    margin-bottom: 10px;
+}
+
+.status-aprobado {
+    background-color: #dcfce7;
+    color: #166534;
+    border: 1px solid #bbf7d0;
+}
+
+.status-pendiente {
+    background-color: #fef9c3;
+    color: #854d0e;
+    border: 1px solid #fef08a;
+}
+
+.status-rechazado {
+    background-color: #fee2e2;
+    color: #991b1b;
+    border: 1px solid #fecaca;
+}
+
+.rejection-reason {
+    margin-top: 15px;
+    background-color: #fff1f2;
+    border-left: 4px solid #e11d48;
+    padding: 12px;
+    border-radius: 4px;
+    font-size: 13px;
+    color: #881337;
+}
+
+.rejection-reason strong {
+    display: block;
+    margin-bottom: 5px;
+    color: #e11d48;
+}
+
+
+.btn-back-nav {
+    text-decoration: none;
+    color: #555;
+    font-weight: bold;
+    display: block;
+    margin-bottom: 10px;
+    transition: color 0.3s;
+}
+
+.btn-back-nav:hover {
+    color: #2d6a4f;
+}
+
+.empty-state-box {
+    text-align: center;
+    padding: 60px;
+    background-color: #fcfcfc;
+    border-radius: 12px;
+    border: 2px dashed #ccc;
+}
+
+.empty-state-box h2 {
+    color: #888;
+}
+
+.empty-state-box p {
+    color: #aaa;
+    margin-bottom: 20px;
+}
+
+.provider-card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+.btn-edit-business {
+    background-color: #f1f5f9;
+    color: #334155;
+    padding: 6px 12px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: bold;
+    border: 1px solid #cbd5e1;
+    transition: background-color 0.2s;
+}
+
+.btn-edit-business:hover {
+    background-color: #e2e8f0;
+}
+
+.provider-category-label {
+    font-size: 12px;
+    color: #888;
+    text-transform: uppercase;
+    display: block;
+    margin-bottom: 8px;
+}
+
+.provider-business-name {
+    margin: 10px 0 5px 0;
+    color: #333;
+}
+
+.provider-business-desc {
+    color: #666;
+    font-size: 14px;
+    line-height: 1.4;
+}
+.action-buttons {
+    display: flex;
+    gap: 8px;
+}
+
+.btn-delete-business {
+    background-color: #fee2e2;
+    color: #991b1b;
+    padding: 6px 12px;
+    border-radius: 6px;
+    font-size: 13px;
+    font-weight: bold;
+    border: 1px solid #fecaca;
+    transition: background-color 0.2s;
+    cursor: pointer;
+}
+
+.btn-delete-business:hover {
+    background-color: #fca5a5;
+}
